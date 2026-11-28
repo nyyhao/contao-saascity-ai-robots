@@ -1,0 +1,16 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    SaaSCity\ContaoAiRobotsBundle\Service\AiRobotsPolicyBuilder: ~
+
+    SaaSCity\ContaoAiRobotsBundle\EventListener\RobotsTxtListener:
+        arguments:
+            $enabled: '%saascity_contao_ai_robots.enabled%'
+            $preset: '%saascity_contao_ai_robots.preset%'
+            $disallowPaths: '%saascity_contao_ai_robots.disallow_paths%'
+            $overrides: '%saascity_contao_ai_robots.overrides%'
+        tags:
+            - { name: kernel.event_listener, event: contao.robots_txt }

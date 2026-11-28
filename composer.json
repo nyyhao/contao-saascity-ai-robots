@@ -1,0 +1,51 @@
+{
+    "name": "saascity/contao-ai-robots-bundle",
+    "description": "Contao CMS 5 bundle hooking contao.robots_txt to manage AI search and training crawler directives (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot).",
+    "type": "contao-bundle",
+    "license": "MIT",
+    "homepage": "https://saascity.io/free-tools/robots-txt-generator",
+    "keywords": [
+        "contao",
+        "contao-bundle",
+        "robots-txt",
+        "ai-crawlers",
+        "gptbot",
+        "claudebot",
+        "perplexitybot",
+        "seo"
+    ],
+    "authors": [
+        {
+            "name": "SaaSCity",
+            "homepage": "https://saascity.io"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nyyhao/contao-saascity-ai-robots/issues",
+        "source": "https://github.com/nyyhao/contao-saascity-ai-robots",
+        "docs": "https://saascity.io/free-tools/robots-txt-generator"
+    },
+    "require": {
+        "php": "^8.1",
+        "contao/core-bundle": "^4.13 || ^5.0",
+        "symfony/config": "^5.4 || ^6.4 || ^7.0",
+        "symfony/dependency-injection": "^5.4 || ^6.4 || ^7.0",
+        "symfony/event-dispatcher": "^5.4 || ^6.4 || ^7.0",
+        "symfony/http-kernel": "^5.4 || ^6.4 || ^7.0",
+        "webignition/robots-txt-file": "^3.0"
+    },
+    "conflict": {
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SaaSCity\\ContaoAiRobotsBundle\\": "src/"
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "SaaSCity\\ContaoAiRobotsBundle\\ContaoManager\\Plugin"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
